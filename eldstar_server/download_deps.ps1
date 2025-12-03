@@ -8,20 +8,20 @@ $ProgressPreference = 'SilentlyContinue';
 Write-Host "Downloading zlib.zip...";
 Invoke-WebRequest -Uri "https://zlib.net/zlib131.zip" -OutFile 'zlib.zip';
 Write-Host "Downloading libpng.zip...";
-Invoke-WebRequest -Uri "https://unlimited.dl.sourceforge.net/project/libpng/libpng16/1.6.47/lpng1647.zip?viasf=1" -OutFile 'libpng.zip';
+Invoke-WebRequest -Uri "https://unlimited.dl.sourceforge.net/project/libpng/libpng16/1.6.51/lpng1651.zip?viasf=1" -OutFile 'libpng.zip';
 Write-Host "Downloading glfw.zip...";
 Invoke-WebRequest -Uri "https://github.com/glfw/glfw/releases/download/3.4/glfw-3.4.zip" -OutFile 'glfw.zip';
 Write-Host "Downloading glm.zip...";
-Invoke-WebRequest -Uri "https://github.com/g-truc/glm/archive/refs/tags/1.0.1.zip" -OutFile 'glm.zip';
+Invoke-WebRequest -Uri "https://github.com/g-truc/glm/archive/refs/tags/1.0.2.zip" -OutFile 'glm.zip';
 Write-Host "Downloading harfbuzz.zip...";
-Invoke-WebRequest -Uri "https://github.com/harfbuzz/harfbuzz/archive/refs/tags/11.0.0.zip" -OutFile 'harfbuzz.zip';
+Invoke-WebRequest -Uri "https://github.com/harfbuzz/harfbuzz/archive/refs/tags/12.2.0.zip" -OutFile 'harfbuzz.zip';
 Write-Host "Downloading freetype-dist.zip...";
-Invoke-WebRequest -Uri "https://github.com/ubawurinna/freetype-windows-binaries/archive/refs/tags/v2.13.3.zip" -OutFile 'freetype-dist.zip';
+Invoke-WebRequest -Uri "https://github.com/ubawurinna/freetype-windows-binaries/archive/refs/tags/v2.14.1.zip" -OutFile 'freetype-dist.zip';
 
 # Why?
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12;
 Write-Host "Downloading freetype.zip...";
-Invoke-WebRequest -Uri "https://download.savannah.gnu.org/releases/freetype/ft2133.zip" -OutFile 'freetype.zip';
+Invoke-WebRequest -Uri "https://download.savannah.gnu.org/releases/freetype/ft2141.zip" -OutFile 'freetype.zip';
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls13;
 
 mkdir sources;
